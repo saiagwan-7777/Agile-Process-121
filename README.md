@@ -8,4 +8,6 @@ Team members:
 Project Description:
 Objectives:
 
-Tools and Technologies
+Tools and Technologies:
+Frontend:HTML,CSS,JAVASCRIPT
+Backend:
